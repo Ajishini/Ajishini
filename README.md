@@ -1,6 +1,6 @@
 # Hi, I'm Ajishini! 👋
 
-### 🌟 Fresher | Frontend Developer | Software Tester
+### 🌟 MERN Stack Developer | Software Tester
 
 I'm an aspiring Frontend Developer and Software Tester passionate about building responsive, user-friendly web applications and ensuring software quality through effective testing.
 
@@ -8,14 +8,16 @@ I'm continuously learning new technologies, developing practical projects, and i
 
 ## 👩‍💻 About Me
 
-- 🌐 Interested in frontend development and software quality assurance.
-- ⚛️ Learning and building user interfaces with React, JavaScript, HTML, CSS, and Bootstrap.
-- 🧪 Interested in manual testing, test case design, and bug reporting.
-- 🔌 Exploring API testing using Postman.
-- 🎭 Learning test automation using Playwright.
+- 💻 Interested in MERN Stack Development and Software Quality Assurance.
+- ⚛️ Building user interfaces using React.js, JavaScript, HTML, CSS, and Bootstrap.
+- 🟢 Developing backend applications using Node.js and Express.js.
+- 🍃 Working with MongoDB for database management.
+- 🧪 Experienced in manual testing, test case design, and bug reporting.
+- 🔌 Familiar with API testing using Postman.
+- 🎭 Familiar with browser automation using Playwright.
 - 🥝 Familiar with Kiwi TCMS for test case management.
-- 🚀 Building practical projects to strengthen my technical skills.
-- 🎯 Looking for entry-level opportunities in frontend development or software testing.
+- 🚀 Completed Full Stack Development training at ALO Infotech.
+- 🎯 Looking for opportunities in MERN Stack Development and Software Testing.
 
 ## 🛠️ Technical Skills
 
@@ -24,35 +26,42 @@ I'm continuously learning new technologies, developing practical projects, and i
 - HTML5
 - CSS3
 - JavaScript
-- React
+- React.js
 - Bootstrap
+
+### ⚙️ Backend Development
+
+- Node.js
+- Express.js
 
 ### 🧪 Software Testing
 
 - Manual Testing
+- Functional Testing
 - Test Case Design
 - Test Scenario Preparation
 - Bug Reporting
-- Functional Testing
 - API Testing
 - Automation Testing
 
 ### 🔧 Testing Tools
 
 - **Postman** — API testing and request validation
-- **Kiwi TCMS** — Test case management
 - **Playwright** — Browser automation and end-to-end testing
+- **Kiwi TCMS** — Test case management
 
 ### 🔗 Version Control
 
 - Git
 - GitHub
+- Visual Studio Code
+- MongoDB Compass
 
 ## 🚀 Featured Projects
 
 ### 🍽️ Restaurant Website
 
-A restaurant-themed web development project.
+A responsive restaurant website developed as a frontend development project.
 
 - Developed as a practical project to strengthen frontend development skills.
 - Focused on presenting restaurant-related information through a website.
@@ -63,7 +72,7 @@ A restaurant-themed web development project.
 
 A React-based fashion shopping website featuring product browsing, search and filtering, cart and wishlist functionality, and matching outfit suggestions.
 
-**Technologies:** React, JavaScript, HTML, CSS, Bootstrap
+**Technologies:** MongoDB, Express.js, React.js, Node.js, JavaScript, HTML5, CSS3, Bootstrap.
 
 🔗 [View Project on GitHub](https://github.com/Ajishini/stylematch)
 
