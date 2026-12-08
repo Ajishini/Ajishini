@@ -2,9 +2,9 @@
 
 ### 🌟 MERN Stack Developer | Software Tester
 
-I'm an aspiring Frontend Developer and Software Tester passionate about building responsive, user-friendly web applications and ensuring software quality through effective testing.
+I'm a MERN Stack Developer with a background in Software Quality Assurance, passionate about building responsive, user-friendly web applications and ensuring software quality through effective testing practices.
 
-I'm continuously learning new technologies, developing practical projects, and improving my skills in frontend development, API testing, and test automation.
+I enjoy developing responsive, user-friendly applications using MongoDB, Express.js, React.js, and Node.js, while continuously improving my development and testing skills through practical projects.
 
 ## 👩‍💻 About Me
 
